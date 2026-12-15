@@ -1,0 +1,5 @@
+﻿association,rho_68,p_spin_68,p_smash_68_surrogate_first_map,p_smash_68_surrogate_second_map,p_moran_68_surrogate_first_map,rho_left34,p_spin_left34,p_smash_left34,p_moran_left34
+Gradient vs adult MDD d,-0.47,0.0075,0.0015,0.1282,0.019,-0.509,0.0058,0.0031,0.0083
+Gradient vs stress-gene index,-0.553,0.0125,0.1286,0.0467,0.1371,-0.555,0.0207,0.0918,0.1089
+Gradient vs FKBP5,-0.639,0.0007,0.0199,,0.0223,-0.653,0.0046,0.0178,0.011
+Stress-gene index vs adult MDD d,0.599,0.001,0.0001,0.0788,0.1178,0.522,0.0056,0.0007,0.0117

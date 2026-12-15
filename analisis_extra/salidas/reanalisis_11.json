@@ -1,0 +1,1068 @@
+{
+ "symmetry": {
+  "real": {
+   "gradient": 0.9897505016789989,
+   "mdd": 0.8537943106310031,
+   "stress": 0.9962931186999879
+  },
+  "smash_median": {
+   "gradient": 0.3267320106701117,
+   "mdd": 0.3055984932662975,
+   "stress": 0.30872025103095213
+  },
+  "msr_median": {
+   "gradient": 0.7883112031360272
+  },
+  "spin_median": {
+   "gradient": 0.5148904221925781
+  }
+ },
+ "key_associations": {
+  "gradient_vs_mdd": {
+   "rho": -0.4699134395536942,
+   "p_spin_rot_y": 0.007499250074992501,
+   "p_smash_surr_x": 0.0014998500149985001,
+   "p_smash_surr_y": 0.12818718128187181,
+   "p_msr_surr_x": 0.018998100189981004,
+   "p_msr_surr_y": 0.0418958104189581
+  },
+  "gradient_vs_stress": {
+   "rho": -0.5530022521662785,
+   "p_spin_rot_y": 0.0124987501249875,
+   "p_smash_surr_x": 0.12858714128587143,
+   "p_smash_surr_y": 0.0466953304669533,
+   "p_msr_surr_x": 0.13708629137086292,
+   "p_msr_surr_y": 0.10888911108889111
+  },
+  "gradient_vs_FKBP5": {
+   "rho": -0.6389281215406343,
+   "p_spin_rot_y": 0.0006999300069993001,
+   "p_smash_surr_x": 0.0198980101989801,
+   "p_msr_surr_x": 0.022297770222977704
+  },
+  "stress_vs_mdd": {
+   "rho": 0.5988299418789573,
+   "p_spin_rot_y": 0.000999900009999,
+   "p_smash_surr_x": 9.999000099990002e-05,
+   "p_smash_surr_y": 0.07879212078792121,
+   "p_msr_surr_x": 0.11778822117788221,
+   "p_msr_surr_y": 0.18218178182181782
+  }
+ },
+ "table1": [
+  {
+   "map": "NR3C1",
+   "rho": -0.42657556208726183,
+   "p_spin": 0.047595240475952406,
+   "p_smash": 0.1416858314168583,
+   "p_msr": 0.19638036196380362,
+   "family": "molecular",
+   "q_pooled_spin": 0.11898810118988101,
+   "q_family_spin": 0.067993200679932,
+   "q_pooled_smash": 0.3306002733060028,
+   "q_family_smash": 0.20240833059551186,
+   "q_pooled_msr": 0.45822084458220846,
+   "q_family_msr": 0.28054337423400516
+  },
+  {
+   "map": "NR3C2",
+   "rho": -0.4082146810703515,
+   "p_spin": 0.10988901109889011,
+   "p_smash": 0.2770722927707229,
+   "p_msr": 0.5506449355064493,
+   "family": "molecular",
+   "q_pooled_spin": 0.21367307713673078,
+   "q_family_spin": 0.12209890122098901,
+   "q_pooled_smash": 0.5025497450254974,
+   "q_family_smash": 0.307858103078581,
+   "q_pooled_msr": 0.8760260337602603,
+   "q_family_msr": 0.6118277061182771
+  },
+  {
+   "map": "FKBP5",
+   "rho": -0.6389281215406343,
+   "p_spin": 0.0006999300069993001,
+   "p_smash": 0.0198980101989801,
+   "p_msr": 0.022297770222977704,
+   "family": "molecular",
+   "q_pooled_spin": 0.021386750213867503,
+   "q_family_spin": 0.006999300069993001,
+   "q_pooled_smash": 0.13298670132986704,
+   "q_family_smash": 0.09524047595240476,
+   "q_pooled_msr": 0.09755274472552745,
+   "q_family_msr": 0.05574442555744426
+  },
+  {
+   "map": "SGK1",
+   "rho": 0.0587090124823453,
+   "p_spin": 0.7858214178582141,
+   "p_smash": 0.7821217878212179,
+   "p_msr": 0.7479252074792521,
+   "family": "molecular",
+   "q_pooled_spin": 0.8620804586208045,
+   "q_family_spin": 0.7858214178582141,
+   "q_pooled_smash": 0.873381411858814,
+   "q_family_smash": 0.7821217878212179,
+   "q_pooled_msr": 0.8766058877983168,
+   "q_family_msr": 0.7479252074792521
+  },
+  {
+   "map": "TSC22D3",
+   "rho": -0.4235981219223575,
+   "p_spin": 0.06059394060593941,
+   "p_smash": 0.0655934406559344,
+   "p_msr": 0.0805919408059194,
+   "family": "molecular",
+   "q_pooled_spin": 0.12475223065928702,
+   "q_family_spin": 0.07574242575742426,
+   "q_pooled_smash": 0.191314201913142,
+   "q_family_smash": 0.1311868813118688,
+   "q_pooled_msr": 0.2820717928207179,
+   "q_family_msr": 0.1611838816118388
+  },
+  {
+   "map": "HSD11B1",
+   "rho": -0.6300721456655342,
+   "p_spin": 0.0035996400359964,
+   "p_smash": 0.028697130286971302,
+   "p_msr": 0.0115988401159884,
+   "family": "molecular",
+   "q_pooled_spin": 0.021386750213867503,
+   "q_family_spin": 0.01333200013332,
+   "q_pooled_smash": 0.14348565143485653,
+   "q_family_smash": 0.09524047595240476,
+   "q_pooled_msr": 0.08539146085391461,
+   "q_family_msr": 0.05574442555744426
+  },
+  {
+   "map": "PVALB",
+   "rho": -0.5438790701225331,
+   "p_spin": 0.011898810118988102,
+   "p_smash": 0.0380961903809619,
+   "p_msr": 0.020997900209979003,
+   "family": "molecular",
+   "q_pooled_spin": 0.039768750397687506,
+   "q_family_spin": 0.024997500249975,
+   "q_pooled_smash": 0.15643435656434357,
+   "q_family_smash": 0.09524047595240476,
+   "q_pooled_msr": 0.09755274472552745,
+   "q_family_msr": 0.05574442555744426
+  },
+  {
+   "map": "SST",
+   "rho": 0.5381150513417566,
+   "p_spin": 0.023297670232976703,
+   "p_smash": 0.23207679232076792,
+   "p_msr": 0.41315868413158685,
+   "family": "molecular",
+   "q_pooled_spin": 0.06272449678109113,
+   "q_family_spin": 0.0388294503882945,
+   "q_pooled_smash": 0.4512604295126043,
+   "q_family_smash": 0.2900959904009599,
+   "q_pooled_msr": 0.7610817865581863,
+   "q_family_msr": 0.5164483551644836
+  },
+  {
+   "map": "VIP",
+   "rho": 0.5293735923960758,
+   "p_spin": 0.003999600039996,
+   "p_smash": 0.00039996000399960006,
+   "p_msr": 0.0045995400459954,
+   "family": "molecular",
+   "q_pooled_spin": 0.021386750213867503,
+   "q_family_spin": 0.01333200013332,
+   "q_pooled_smash": 0.013998600139986002,
+   "q_family_smash": 0.003999600039996,
+   "q_pooled_msr": 0.06999300069993,
+   "q_family_msr": 0.045995400459954004
+  },
+  {
+   "map": "Stress-gene index (PC1)",
+   "rho": -0.5530022521662785,
+   "p_spin": 0.0124987501249875,
+   "p_smash": 0.12858714128587143,
+   "p_msr": 0.13708629137086292,
+   "family": "molecular",
+   "q_pooled_spin": 0.039768750397687506,
+   "q_family_spin": 0.024997500249975,
+   "q_pooled_smash": 0.32396760323967605,
+   "q_family_smash": 0.20240833059551186,
+   "q_pooled_msr": 0.39976771553613866,
+   "q_family_msr": 0.22847715228477153
+  },
+  {
+   "map": "PET receptor PC1",
+   "rho": 0.21464289804176045,
+   "p_spin": 0.3534646535346465,
+   "p_smash": 0.4450554944505549,
+   "p_msr": 0.6912308769123088,
+   "family": "PET",
+   "q_pooled_spin": 0.5669433056694331,
+   "q_family_spin": 0.8315168483151685,
+   "q_pooled_smash": 0.6772583611204097,
+   "q_family_smash": 0.8942635148249881,
+   "q_pooled_msr": 0.8766058877983168,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET 5HT1A",
+   "rho": 0.3408787265717448,
+   "p_spin": 0.19308069193080693,
+   "p_smash": 0.2308769123087691,
+   "p_msr": 0.3300669933006699,
+   "family": "PET",
+   "q_pooled_spin": 0.3556749588199075,
+   "q_family_spin": 0.6757824217578242,
+   "q_pooled_smash": 0.4512604295126043,
+   "q_family_smash": 0.8080691930806919,
+   "q_pooled_msr": 0.6795496920896146,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET 5HT1B",
+   "rho": -0.044356223995113936,
+   "p_spin": 0.7891210878912108,
+   "p_smash": 0.7985201479852014,
+   "p_msr": 0.7602239776022398,
+   "family": "PET",
+   "q_pooled_spin": 0.8620804586208045,
+   "q_family_spin": 0.8983785831943122,
+   "q_pooled_smash": 0.873381411858814,
+   "q_family_smash": 0.9171882811718828,
+   "q_pooled_msr": 0.8766058877983168,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET 5HT2A",
+   "rho": 0.398595258999122,
+   "p_spin": 0.0170982901709829,
+   "p_smash": 0.006299370062993701,
+   "p_msr": 0.025897410258974102,
+   "family": "PET",
+   "q_pooled_spin": 0.04987001299870012,
+   "q_family_spin": 0.07181281871812818,
+   "q_pooled_smash": 0.05511948805119488,
+   "q_family_smash": 0.04409559044095591,
+   "q_pooled_msr": 0.10071215100712151,
+   "q_family_msr": 0.1812818718128187
+  },
+  {
+   "map": "PET 5HT4",
+   "rho": 0.5881454760877436,
+   "p_spin": 0.004399560043995601,
+   "p_smash": 0.0035996400359964,
+   "p_msr": 0.012198780121987801,
+   "family": "PET",
+   "q_pooled_spin": 0.021386750213867503,
+   "q_family_spin": 0.02887211278872113,
+   "q_pooled_smash": 0.041995800419958006,
+   "q_family_smash": 0.0377962203779622,
+   "q_pooled_msr": 0.08539146085391461,
+   "q_family_msr": 0.12808719128087193
+  },
+  {
+   "map": "PET 5HT6",
+   "rho": -0.044852464022598,
+   "p_spin": 0.8112188781121887,
+   "p_smash": 0.7239276072392761,
+   "p_msr": 0.7764223577642235,
+   "family": "PET",
+   "q_pooled_spin": 0.8620804586208045,
+   "q_family_spin": 0.8983785831943122,
+   "q_pooled_smash": 0.844582208445822,
+   "q_family_smash": 0.8942635148249881,
+   "q_pooled_msr": 0.8766058877983168,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET 5HTT",
+   "rho": -0.08447532160171012,
+   "p_spin": 0.7614238576142386,
+   "p_smash": 0.6407359264073592,
+   "p_msr": 0.6846315368463154,
+   "family": "PET",
+   "q_pooled_spin": 0.8620804586208045,
+   "q_family_spin": 0.8983785831943122,
+   "q_pooled_smash": 0.844582208445822,
+   "q_family_smash": 0.8942635148249881,
+   "q_pooled_msr": 0.8766058877983168,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET D1",
+   "rho": 0.15343506351677333,
+   "p_spin": 0.5145485451454854,
+   "p_smash": 0.41995800419958,
+   "p_msr": 0.49555044495550443,
+   "family": "PET",
+   "q_pooled_spin": 0.7830086556561734,
+   "q_family_spin": 0.8983785831943122,
+   "q_pooled_smash": 0.66811500668115,
+   "q_family_smash": 0.8942635148249881,
+   "q_pooled_msr": 0.8672132786721327,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET D2",
+   "rho": 0.28312672374770687,
+   "p_spin": 0.35636436356364365,
+   "p_smash": 0.28717128287171284,
+   "p_msr": 0.37346265373462656,
+   "family": "PET",
+   "q_pooled_spin": 0.5669433056694331,
+   "q_family_spin": 0.8315168483151685,
+   "q_pooled_smash": 0.5025497450254974,
+   "q_family_smash": 0.8615138486151386,
+   "q_pooled_msr": 0.7261773822617739,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET DAT",
+   "rho": 0.033897011108142146,
+   "p_spin": 0.9077092290770923,
+   "p_smash": 0.8513148685131486,
+   "p_msr": 0.89001099890011,
+   "family": "PET",
+   "q_pooled_spin": 0.9344065593440656,
+   "q_family_spin": 0.9530946905309469,
+   "q_pooled_smash": 0.899204197227336,
+   "q_family_smash": 0.9171882811718828,
+   "q_pooled_msr": 0.9488293594882936,
+   "q_family_msr": 0.9873012698730127
+  },
+  {
+   "map": "PET FDOPA",
+   "rho": 0.11035614765049433,
+   "p_spin": 0.6702329767023297,
+   "p_smash": 0.5226477352264773,
+   "p_msr": 0.6314368563143685,
+   "family": "PET",
+   "q_pooled_spin": 0.8620804586208045,
+   "q_family_spin": 0.8983785831943122,
+   "q_pooled_smash": 0.7621946138719461,
+   "q_family_smash": 0.8942635148249881,
+   "q_pooled_msr": 0.8766058877983168,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET NET",
+   "rho": -0.5565904492880863,
+   "p_spin": 0.005499450054994501,
+   "p_smash": 0.0022997700229977,
+   "p_msr": 0.00019998000199980003,
+   "family": "PET",
+   "q_pooled_spin": 0.021386750213867503,
+   "q_family_spin": 0.02887211278872113,
+   "q_pooled_smash": 0.04024597540245975,
+   "q_family_smash": 0.0377962203779622,
+   "q_pooled_msr": 0.006999300069993001,
+   "q_family_msr": 0.004199580041995801
+  },
+  {
+   "map": "PET GABAA",
+   "rho": -0.20177882963698132,
+   "p_spin": 0.25947405259474055,
+   "p_smash": 0.36576342365763426,
+   "p_msr": 0.5215478452154785,
+   "family": "PET",
+   "q_pooled_spin": 0.45407959204079595,
+   "q_family_spin": 0.7784221577842215,
+   "q_pooled_smash": 0.609605706096057,
+   "q_family_smash": 0.8942635148249881,
+   "q_pooled_msr": 0.8692464086924642,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET NMDA",
+   "rho": -0.05149444592892315,
+   "p_spin": 0.7639236076392361,
+   "p_smash": 0.6781321867813219,
+   "p_msr": 0.7675232476752325,
+   "family": "PET",
+   "q_pooled_spin": 0.8620804586208045,
+   "q_family_spin": 0.8983785831943122,
+   "q_pooled_smash": 0.844582208445822,
+   "q_family_smash": 0.8942635148249881,
+   "q_pooled_msr": 0.8766058877983168,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET MGLUR5",
+   "rho": 0.0031301294041302438,
+   "p_spin": 0.9867013298670133,
+   "p_smash": 0.9841015898410159,
+   "p_msr": 0.9873012698730127,
+   "family": "PET",
+   "q_pooled_spin": 0.9867013298670132,
+   "q_family_spin": 0.9867013298670132,
+   "q_pooled_smash": 0.9841015898410159,
+   "q_family_smash": 0.984101589841016,
+   "q_pooled_msr": 0.9873012698730128,
+   "q_family_msr": 0.9873012698730127
+  },
+  {
+   "map": "PET CB1",
+   "rho": 0.5698744131007366,
+   "p_spin": 0.0046995300469953,
+   "p_smash": 0.12958704129587043,
+   "p_msr": 0.14088591140885912,
+   "family": "PET",
+   "q_pooled_spin": 0.021386750213867503,
+   "q_family_spin": 0.02887211278872113,
+   "q_pooled_smash": 0.32396760323967605,
+   "q_family_smash": 0.6673132686731327,
+   "q_pooled_msr": 0.39976771553613866,
+   "q_family_msr": 0.7396510348965104
+  },
+  {
+   "map": "PET MOR",
+   "rho": 0.5564377600488605,
+   "p_spin": 0.005499450054994501,
+   "p_smash": 0.1588841115888411,
+   "p_msr": 0.23067693230676933,
+   "family": "PET",
+   "q_pooled_spin": 0.021386750213867503,
+   "q_family_spin": 0.02887211278872113,
+   "q_pooled_smash": 0.34755899410058994,
+   "q_family_smash": 0.6673132686731327,
+   "q_pooled_msr": 0.5046057894210579,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET H3",
+   "rho": 0.1268465854868878,
+   "p_spin": 0.6672332766723328,
+   "p_smash": 0.7075292470752925,
+   "p_msr": 0.9473052694730527,
+   "family": "PET",
+   "q_pooled_spin": 0.8620804586208045,
+   "q_family_spin": 0.8983785831943122,
+   "q_pooled_smash": 0.844582208445822,
+   "q_family_smash": 0.8942635148249881,
+   "q_pooled_msr": 0.9751671891634366,
+   "q_family_msr": 0.9873012698730127
+  },
+  {
+   "map": "PET A4B2",
+   "rho": 0.13665686910714966,
+   "p_spin": 0.678932106789321,
+   "p_smash": 0.6303369663033697,
+   "p_msr": 0.7457254274572542,
+   "family": "PET",
+   "q_pooled_spin": 0.8620804586208045,
+   "q_family_spin": 0.8983785831943122,
+   "q_pooled_smash": 0.844582208445822,
+   "q_family_smash": 0.8942635148249881,
+   "q_pooled_msr": 0.8766058877983168,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET M1",
+   "rho": 0.06943609417514882,
+   "p_spin": 0.7586241375862414,
+   "p_smash": 0.6691330866913309,
+   "p_msr": 0.6659334066593341,
+   "family": "PET",
+   "q_pooled_spin": 0.8620804586208045,
+   "q_family_spin": 0.8983785831943122,
+   "q_pooled_smash": 0.844582208445822,
+   "q_family_smash": 0.8942635148249881,
+   "q_pooled_msr": 0.8766058877983168,
+   "q_family_msr": 0.9591099713558054
+  },
+  {
+   "map": "PET VACHT",
+   "rho": -0.045081497881436804,
+   "p_spin": 0.8128187181281872,
+   "p_smash": 0.8735126487351265,
+   "p_msr": 0.8946105389461054,
+   "family": "PET",
+   "q_pooled_spin": 0.8620804586208045,
+   "q_family_spin": 0.8983785831943122,
+   "q_pooled_smash": 0.899204197227336,
+   "q_family_smash": 0.9171882811718828,
+   "q_pooled_msr": 0.9488293594882936,
+   "q_family_msr": 0.9873012698730127
+  },
+  {
+   "map": "T1w/T2w myelin",
+   "rho": -0.7030576020154979,
+   "p_spin": 0.0028997100289971,
+   "p_smash": 0.043695630436956304,
+   "p_msr": 0.014698530146985302,
+   "family": "hierarchy",
+   "q_pooled_spin": 0.021386750213867503,
+   "q_family_spin": 0.0057994200579942,
+   "q_pooled_smash": 0.15643435656434357,
+   "q_family_smash": 0.050994900509949,
+   "q_pooled_msr": 0.08574142585741427,
+   "q_family_msr": 0.029397060293970604
+  },
+  {
+   "map": "Evolutionary expansion",
+   "rho": 0.4259266328205519,
+   "p_spin": 0.057194280571942806,
+   "p_smash": 0.0446955304469553,
+   "p_msr": 0.1484851514848515,
+   "family": "hierarchy",
+   "q_pooled_spin": 0.12475223065928702,
+   "q_family_spin": 0.057194280571942806,
+   "q_pooled_smash": 0.15643435656434357,
+   "q_family_smash": 0.050994900509949,
+   "q_pooled_msr": 0.39976771553613866,
+   "q_family_msr": 0.1673832616738326
+  },
+  {
+   "map": "Developmental expansion",
+   "rho": 0.3250753903118677,
+   "p_spin": 0.055594440555944404,
+   "p_smash": 0.022797720227977204,
+   "p_msr": 0.1673832616738326,
+   "family": "hierarchy",
+   "q_pooled_spin": 0.12475223065928702,
+   "q_family_spin": 0.057194280571942806,
+   "q_pooled_smash": 0.13298670132986704,
+   "q_family_smash": 0.050994900509949,
+   "q_pooled_msr": 0.4184581541845815,
+   "q_family_msr": 0.1673832616738326
+  },
+  {
+   "map": "MEG intrinsic timescale",
+   "rho": 0.7393212963316409,
+   "p_spin": 0.0024997500249975004,
+   "p_smash": 0.050994900509949,
+   "p_msr": 0.0059994000599940004,
+   "family": "hierarchy",
+   "q_pooled_spin": 0.021386750213867503,
+   "q_family_spin": 0.0057994200579942,
+   "q_pooled_smash": 0.16225650162256502,
+   "q_family_smash": 0.050994900509949,
+   "q_pooled_msr": 0.06999300069993,
+   "q_family_msr": 0.023997600239976002
+  }
+ ],
+ "table2_fdr": [
+  {
+   "disorder": "MDD adults",
+   "axis": "Principal functional gradient",
+   "rho": -0.4699134395536943,
+   "p_spin": 0.0082991700829917,
+   "q_spin_30": 0.062993700629937
+  },
+  {
+   "disorder": "MDD adults",
+   "axis": "T1w/T2w myelin",
+   "rho": 0.43731210908707463,
+   "p_spin": 0.025597440255974404,
+   "q_spin_30": 0.10123987601239877
+  },
+  {
+   "disorder": "MDD adults",
+   "axis": "Evolutionary expansion",
+   "rho": -0.2387646620649564,
+   "p_spin": 0.24887511248875113,
+   "q_spin_30": 0.392960703929607
+  },
+  {
+   "disorder": "MDD adults",
+   "axis": "Developmental expansion",
+   "rho": -0.2141037024848202,
+   "p_spin": 0.21487851214878512,
+   "q_spin_30": 0.379197374380209
+  },
+  {
+   "disorder": "MDD adults",
+   "axis": "MEG intrinsic timescale",
+   "rho": -0.46892089319288377,
+   "p_spin": 0.021597840215978402,
+   "q_spin_30": 0.10123987601239877
+  },
+  {
+   "disorder": "MDD recurrent",
+   "axis": "Principal functional gradient",
+   "rho": -0.48826067358482,
+   "p_spin": 0.005499450054994501,
+   "q_spin_30": 0.062993700629937
+  },
+  {
+   "disorder": "MDD recurrent",
+   "axis": "T1w/T2w myelin",
+   "rho": 0.41045659580493304,
+   "p_spin": 0.026997300269973004,
+   "q_spin_30": 0.10123987601239877
+  },
+  {
+   "disorder": "MDD recurrent",
+   "axis": "Evolutionary expansion",
+   "rho": -0.22346720769605877,
+   "p_spin": 0.28147185281471854,
+   "q_spin_30": 0.41867241847243847
+  },
+  {
+   "disorder": "MDD recurrent",
+   "axis": "Developmental expansion",
+   "rho": -0.27204703545607156,
+   "p_spin": 0.09099090090990901,
+   "q_spin_30": 0.22747725227477253
+  },
+  {
+   "disorder": "MDD recurrent",
+   "axis": "MEG intrinsic timescale",
+   "rho": -0.47562419186492666,
+   "p_spin": 0.0105989401059894,
+   "q_spin_30": 0.0635936406359364
+  },
+  {
+   "disorder": "MDD adolescents",
+   "axis": "Principal functional gradient",
+   "rho": -0.2051115652997188,
+   "p_spin": 0.19038096190380963,
+   "q_spin_30": 0.37533746625337466
+  },
+  {
+   "disorder": "MDD adolescents",
+   "axis": "T1w/T2w myelin",
+   "rho": 0.1726823312178072,
+   "p_spin": 0.3104689531046895,
+   "q_spin_30": 0.42336675423366754
+  },
+  {
+   "disorder": "MDD adolescents",
+   "axis": "Evolutionary expansion",
+   "rho": 0.14130289576715227,
+   "p_spin": 0.38236176382361764,
+   "q_spin_30": 0.4779522047795221
+  },
+  {
+   "disorder": "MDD adolescents",
+   "axis": "Developmental expansion",
+   "rho": -0.07716974302128822,
+   "p_spin": 0.5860413958604139,
+   "q_spin_30": 0.651157106511571
+  },
+  {
+   "disorder": "MDD adolescents",
+   "axis": "MEG intrinsic timescale",
+   "rho": -0.22647019563383247,
+   "p_spin": 0.2390760923907609,
+   "q_spin_30": 0.392960703929607
+  },
+  {
+   "disorder": "BD",
+   "axis": "Principal functional gradient",
+   "rho": -0.34476637679724065,
+   "p_spin": 0.03899610038996101,
+   "q_spin_30": 0.12988701129887012
+  },
+  {
+   "disorder": "BD",
+   "axis": "T1w/T2w myelin",
+   "rho": 0.2120934495361201,
+   "p_spin": 0.2930706929307069,
+   "q_spin_30": 0.41867241847243847
+  },
+  {
+   "disorder": "BD",
+   "axis": "Evolutionary expansion",
+   "rho": -0.479042602272997,
+   "p_spin": 0.008399160083991601,
+   "q_spin_30": 0.062993700629937
+  },
+  {
+   "disorder": "BD",
+   "axis": "Developmental expansion",
+   "rho": -0.3190945184795587,
+   "p_spin": 0.04329567043295671,
+   "q_spin_30": 0.12988701129887012
+  },
+  {
+   "disorder": "BD",
+   "axis": "MEG intrinsic timescale",
+   "rho": -0.19193770055212597,
+   "p_spin": 0.46035396460353967,
+   "q_spin_30": 0.5524247575242476
+  },
+  {
+   "disorder": "SCZ",
+   "axis": "Principal functional gradient",
+   "rho": -0.08581544725993034,
+   "p_spin": 0.7355264473552645,
+   "q_spin_30": 0.7880640507377834
+  },
+  {
+   "disorder": "SCZ",
+   "axis": "T1w/T2w myelin",
+   "rho": 0.04401477343892335,
+   "p_spin": 0.8746125387461254,
+   "q_spin_30": 0.8746125387461254
+  },
+  {
+   "disorder": "SCZ",
+   "axis": "Evolutionary expansion",
+   "rho": -0.3835545846726646,
+   "p_spin": 0.068993100689931,
+   "q_spin_30": 0.18816300188163002
+  },
+  {
+   "disorder": "SCZ",
+   "axis": "Developmental expansion",
+   "rho": -0.14920359235562178,
+   "p_spin": 0.34056594340565943,
+   "q_spin_30": 0.44421644792042536
+  },
+  {
+   "disorder": "SCZ",
+   "axis": "MEG intrinsic timescale",
+   "rho": -0.09371749244801113,
+   "p_spin": 0.7888211178882112,
+   "q_spin_30": 0.816021846091253
+  },
+  {
+   "disorder": "OCD",
+   "axis": "Principal functional gradient",
+   "rho": -0.4044478440906282,
+   "p_spin": 0.0026997300269973002,
+   "q_spin_30": 0.062993700629937
+  },
+  {
+   "disorder": "OCD",
+   "axis": "T1w/T2w myelin",
+   "rho": 0.14601508280781683,
+   "p_spin": 0.20017998200179982,
+   "q_spin_30": 0.37533746625337466
+  },
+  {
+   "disorder": "OCD",
+   "axis": "Evolutionary expansion",
+   "rho": -0.07748401374257138,
+   "p_spin": 0.5194480551944806,
+   "q_spin_30": 0.5993631406090161
+  },
+  {
+   "disorder": "OCD",
+   "axis": "Developmental expansion",
+   "rho": -0.19616302666141008,
+   "p_spin": 0.1541845815418458,
+   "q_spin_30": 0.3303955318753839
+  },
+  {
+   "disorder": "OCD",
+   "axis": "MEG intrinsic timescale",
+   "rho": -0.13406509694852892,
+   "p_spin": 0.11738826117388261,
+   "q_spin_30": 0.2708959873243445
+  }
+ ],
+ "collinearity": {
+  "names": [
+   "T1w/T2w myelin",
+   "Evolutionary expansion",
+   "Developmental expansion",
+   "MEG intrinsic timescale",
+   "PET PC1",
+   "Gradient",
+   "Stress index"
+  ],
+  "pearson_r": [
+   [
+    1.0,
+    -0.571,
+    -0.404,
+    -0.681,
+    -0.353,
+    -0.681,
+    0.73
+   ],
+   [
+    -0.571,
+    1.0,
+    0.487,
+    0.292,
+    0.232,
+    0.449,
+    -0.32
+   ],
+   [
+    -0.404,
+    0.487,
+    1.0,
+    0.003,
+    -0.013,
+    0.318,
+    -0.041
+   ],
+   [
+    -0.681,
+    0.292,
+    0.003,
+    1.0,
+    0.225,
+    0.749,
+    -0.663
+   ],
+   [
+    -0.353,
+    0.232,
+    -0.013,
+    0.225,
+    1.0,
+    0.153,
+    -0.601
+   ],
+   [
+    -0.681,
+    0.449,
+    0.318,
+    0.749,
+    0.153,
+    1.0,
+    -0.535
+   ],
+   [
+    0.73,
+    -0.32,
+    -0.041,
+    -0.663,
+    -0.601,
+    -0.535,
+    1.0
+   ]
+  ],
+  "spearman": [
+   [
+    1.0,
+    -0.511,
+    -0.348,
+    -0.775,
+    -0.48,
+    -0.703,
+    0.757
+   ],
+   [
+    -0.511,
+    1.0,
+    0.491,
+    0.283,
+    0.209,
+    0.426,
+    -0.197
+   ],
+   [
+    -0.348,
+    0.491,
+    1.0,
+    0.068,
+    0.095,
+    0.325,
+    -0.011
+   ],
+   [
+    -0.775,
+    0.283,
+    0.068,
+    1.0,
+    0.429,
+    0.739,
+    -0.783
+   ],
+   [
+    -0.48,
+    0.209,
+    0.095,
+    0.429,
+    1.0,
+    0.215,
+    -0.675
+   ],
+   [
+    -0.703,
+    0.426,
+    0.325,
+    0.739,
+    0.215,
+    1.0,
+    -0.553
+   ],
+   [
+    0.757,
+    -0.197,
+    -0.011,
+    -0.783,
+    -0.675,
+    -0.553,
+    1.0
+   ]
+  ],
+  "VIF_all7": {
+   "T1w/T2w myelin": 4.45,
+   "Evolutionary expansion": 1.76,
+   "Developmental expansion": 1.91,
+   "MEG intrinsic timescale": 3.79,
+   "PET PC1": 1.77,
+   "Gradient": 3.06,
+   "Stress index": 3.9
+  },
+  "condition_number_all7": 5.1064746747575605,
+  "VIF_paper_model_6": {
+   "T1w/T2w myelin": 3.36,
+   "Evolutionary expansion": 1.73,
+   "Developmental expansion": 1.83,
+   "MEG intrinsic timescale": 3.61,
+   "PET PC1": 1.22,
+   "Gradient": 3.06
+  }
+ },
+ "incremental": {
+  "stress_beyond_gradient (paper)": {
+   "dR2": 0.16789693122684612,
+   "r2_base": 0.23197603054467486,
+   "p_rot_added": 0.007999200079992,
+   "p_smash_added": 0.00029997000299970003,
+   "p_msr_added": 0.2074792520747925,
+   "p_smash_residualised_added": 0.0003999200159968006,
+   "partial_r": 0.4675563848696061,
+   "partial_spearman": 0.46089194064251937
+  },
+  "gradient_beyond_other_axes_PET (paper)": {
+   "dR2": 0.052001388179344965,
+   "r2_base": 0.41719566250134543,
+   "p_rot_added": 0.07139286071392861,
+   "p_smash_added": 0.0136986301369863,
+   "p_msr_added": 0.036096390360963904,
+   "p_smash_residualised_added": 0.018196360727854428,
+   "partial_r": -0.2987074682941065,
+   "partial_spearman": -0.28303822966722336
+  },
+  "stress_beyond_all_axes_PET_gradient (new)": {
+   "dR2": 0.047177021425456656,
+   "r2_base": 0.4691970506806904,
+   "p_rot_added": 0.07129287071292871,
+   "p_smash_added": 0.011198880111988802,
+   "p_msr_added": 0.30426957304269575,
+   "p_smash_residualised_added": 0.01279744051189762,
+   "partial_r": 0.29812513649847555,
+   "partial_spearman": 0.3277401841095495,
+   "r2_full": 0.516374072106147,
+   "adj_r2_full": 0.45995104718519764
+  },
+  "stress_beyond_myelin_timescale_gradient (new)": {
+   "dR2": 0.17307712803948194,
+   "r2_base": 0.2599858825420307,
+   "p_rot_added": 0.006999300069993001,
+   "p_smash_added": 0.00019998000199980003,
+   "p_msr_added": 0.19568043195680432,
+   "p_smash_residualised_added": 0.0001999600079984003,
+   "partial_r": 0.48361508342548176,
+   "partial_spearman": 0.457571856890018
+  },
+  "stress_beyond_hierarchy_PC1 (new)": {
+   "dR2": 0.13595381355003233,
+   "r2_base": 0.25011370598950433,
+   "p_rot_added": 0.011198880111988802,
+   "p_smash_added": 0.00029997000299970003,
+   "p_msr_added": 0.20237976202379762,
+   "p_smash_residualised_added": 0.0003999200159968006,
+   "partial_r": 0.42579248209938186,
+   "partial_spearman": 0.4562850393791567,
+   "hierarchy_pc1_variance": 0.5847891718667045,
+   "rho_hpc1_gradient": 0.8865518952551819
+  },
+  "gradient_beyond_stress (new)": {
+   "dR2": 0.03522212344193054,
+   "r2_base": 0.36465083832959044,
+   "p_rot_added": 0.06429357064293571,
+   "p_smash_added": 0.019098090190980903,
+   "p_msr_added": 0.0644935506449355,
+   "p_smash_residualised_added": 0.016796640671865627,
+   "partial_r": -0.23545154078532532,
+   "partial_spearman": -0.2079493060015486
+  },
+  "stress_single (new)": {
+   "dR2": 0.36465083832959044,
+   "r2_base": 0.0,
+   "p_rot_added": 0.004299570042995701,
+   "p_smash_added": 9.999000099990002e-05,
+   "p_msr_added": 0.18518148185181482
+  },
+  "gradient_single (new)": {
+   "dR2": 0.23197603054467486,
+   "r2_base": 0.0,
+   "p_rot_added": 0.006999300069993001,
+   "p_smash_added": 0.0023997600239976003,
+   "p_msr_added": 0.031296870312968704
+  }
+ },
+ "mediation_registered": {
+  "indirect": -0.25949393864564707,
+  "p_spin": 0.0805919408059194,
+  "p_smash_exposure": 0.2656734326567343,
+  "p_smash_mediator": 9.999000099990002e-05,
+  "p_msr_exposure": 0.46485351464853514
+ },
+ "step_cutpoints": {
+  "cuts_pct": [
+   10,
+   15,
+   20,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50
+  ],
+  "dR2_step_beyond_linear": [
+   0.0362,
+   0.0816,
+   0.1023,
+   0.1719,
+   0.0196,
+   0.0,
+   0.0001,
+   0.0361,
+   0.0272
+  ],
+  "dR2_at_20": 0.10234051276270872,
+  "p_spin_at20_fixed": 0.020595880823835233,
+  "p_smash_at20_fixed": 0.011797640471905619,
+  "p_spin_max_over_cuts": 0.12337532493501299,
+  "p_smash_max_over_cuts": 0.08018396320735853
+ },
+ "left_only": {
+  "gradient_vs_mdd": {
+   "rho": -0.5093215218391126,
+   "p_spin": 0.0057994200579942,
+   "p_smash_surr_x": 0.0030996900309969004,
+   "p_msr_surr_x": 0.0082991700829917
+  },
+  "gradient_vs_stress": {
+   "rho": -0.5550802139037433,
+   "p_spin": 0.0206979302069793,
+   "p_smash_surr_x": 0.0917908209179082,
+   "p_msr_surr_x": 0.10888911108889111
+  },
+  "gradient_vs_FKBP5": {
+   "rho": -0.6525592055003819,
+   "p_spin": 0.0045995400459954,
+   "p_smash_surr_x": 0.017798220177982202,
+   "p_msr_surr_x": 0.010998900109989001
+  },
+  "stress_vs_mdd": {
+   "rho": 0.5218520843326042,
+   "p_spin": 0.005599440055994401,
+   "p_smash_surr_x": 0.0006999300069993001,
+   "p_msr_surr_x": 0.0117988201179882
+  },
+  "stress_index_left_pc1_vs_full_r": 0.9999549522564797,
+  "stress_beyond_gradient": {
+   "dR2": 0.1149914959469186,
+   "p_spin": 0.014898510148985102,
+   "p_smash": 0.009099090090990901
+  },
+  "stress_beyond_all_axes_PET": {
+   "dR2": 0.03547231396374628,
+   "p_spin": 0.12008799120087991,
+   "p_smash": 0.09419058094190581
+  }
+ }
+}

@@ -1,0 +1,99 @@
+reanalisis/table1[3]/q_pooled_spin: 0.8604 -> 0.8621
+reanalisis/table1[12]/p_spin: 0.7867 -> 0.7891
+reanalisis/table1[12]/p_smash: 0.7983 -> 0.7985
+reanalisis/table1[12]/q_pooled_spin: 0.8604 -> 0.8621
+reanalisis/table1[12]/q_family_spin: 0.8966 -> 0.8984
+reanalisis/table1[14]/p_spin: 0.0020 -> 0.0044
+reanalisis/table1[15]/q_pooled_spin: 0.8604 -> 0.8621
+reanalisis/table1[15]/q_family_spin: 0.8966 -> 0.8984
+reanalisis/table1[16]/q_pooled_spin: 0.8604 -> 0.8621
+reanalisis/table1[16]/q_family_spin: 0.8966 -> 0.8984
+reanalisis/table1[17]/q_family_spin: 0.8966 -> 0.8984
+reanalisis/table1[20]/q_pooled_spin: 0.8604 -> 0.8621
+reanalisis/table1[20]/q_family_spin: 0.8966 -> 0.8984
+reanalisis/table1[22]/q_pooled_smash: 0.6094 -> 0.6096
+reanalisis/table1[23]/q_pooled_spin: 0.8604 -> 0.8621
+reanalisis/table1[23]/q_family_spin: 0.8966 -> 0.8984
+reanalisis/table1[24]/p_spin: 0.9863 -> 0.9867
+reanalisis/table1[24]/q_pooled_spin: 0.9863 -> 0.9867
+reanalisis/table1[24]/q_family_spin: 0.9863 -> 0.9867
+reanalisis/table1[27]/q_pooled_spin: 0.8604 -> 0.8621
+reanalisis/table1[27]/q_family_spin: 0.8966 -> 0.8984
+reanalisis/table1[28]/q_pooled_spin: 0.8604 -> 0.8621
+reanalisis/table1[28]/q_family_spin: 0.8966 -> 0.8984
+reanalisis/table1[29]/p_spin: 0.7562 -> 0.7586
+reanalisis/table1[29]/q_pooled_spin: 0.8604 -> 0.8621
+reanalisis/table1[29]/q_family_spin: 0.8966 -> 0.8984
+reanalisis/table1[30]/p_spin: 0.8103 -> 0.8128
+reanalisis/table1[30]/q_pooled_spin: 0.8604 -> 0.8621
+reanalisis/table1[30]/q_family_spin: 0.8966 -> 0.8984
+reanalisis/table2_fdr[1]/p_spin: 0.0232 -> 0.0256
+reanalisis/table2_fdr[1]/q_spin_30: 0.0994 -> 0.1012
+reanalisis/table2_fdr[4]/q_spin_30: 0.0994 -> 0.1012
+reanalisis/table2_fdr[5]/p_spin: 0.0031 -> 0.0055
+reanalisis/table2_fdr[5]/q_spin_30: 0.0465 -> 0.0630
+reanalisis/table2_fdr[7]/p_spin: 0.2791 -> 0.2815
+reanalisis/table2_fdr[10]/q_spin_30: 0.3708 -> 0.3753
+reanalisis/table2_fdr[11]/p_spin: 0.3080 -> 0.3105
+reanalisis/table2_fdr[11]/q_spin_30: 0.4200 -> 0.4234
+reanalisis/table2_fdr[13]/p_spin: 0.5836 -> 0.5860
+reanalisis/table2_fdr[13]/q_spin_30: 0.6485 -> 0.6512
+reanalisis/table2_fdr[25]/q_spin_30: 0.0465 -> 0.0630
+reanalisis/table2_fdr[26]/p_spin: 0.1978 -> 0.2002
+reanalisis/table2_fdr[26]/q_spin_30: 0.3708 -> 0.3753
+reanalisis/table2_fdr[27]/p_spin: 0.5170 -> 0.5194
+reanalisis/table2_fdr[27]/q_spin_30: 0.5966 -> 0.5994
+reanalisis/table2_fdr[28]/p_spin: 0.1518 -> 0.1542
+reanalisis/table2_fdr[28]/q_spin_30: 0.3253 -> 0.3304
+reanalisis/table2_fdr[29]/p_spin: 0.1149 -> 0.1174
+reanalisis/table2_fdr[29]/q_spin_30: 0.2651 -> 0.2709
+nulos_conjuntos_genes/seconds: 80.0608 -> 51.1900
+tabla1_tres_nulos_fdr.csv SGK1 / 0.0587090124823453 q_pooled_spin: 0.8604 -> 0.8621
+tabla1_tres_nulos_fdr.csv PET 5HT1B / -0.044356223995113936 p_spin: 0.7867 -> 0.7891
+tabla1_tres_nulos_fdr.csv PET 5HT1B / -0.044356223995113936 p_smash: 0.7983 -> 0.7985
+tabla1_tres_nulos_fdr.csv PET 5HT1B / -0.044356223995113936 q_pooled_spin: 0.8604 -> 0.8621
+tabla1_tres_nulos_fdr.csv PET 5HT1B / -0.044356223995113936 q_family_spin: 0.8966 -> 0.8984
+tabla1_tres_nulos_fdr.csv PET 5HT4 / 0.5881454760877436 p_spin: 0.0020 -> 0.0044
+tabla1_tres_nulos_fdr.csv PET 5HT6 / -0.044852464022598 q_pooled_spin: 0.8604 -> 0.8621
+tabla1_tres_nulos_fdr.csv PET 5HT6 / -0.044852464022598 q_family_spin: 0.8966 -> 0.8984
+tabla1_tres_nulos_fdr.csv PET 5HTT / -0.08447532160171012 q_pooled_spin: 0.8604 -> 0.8621
+tabla1_tres_nulos_fdr.csv PET 5HTT / -0.08447532160171012 q_family_spin: 0.8966 -> 0.8984
+tabla1_tres_nulos_fdr.csv PET D1 / 0.15343506351677333 q_family_spin: 0.8966 -> 0.8984
+tabla1_tres_nulos_fdr.csv PET FDOPA / 0.11035614765049433 q_pooled_spin: 0.8604 -> 0.8621
+tabla1_tres_nulos_fdr.csv PET FDOPA / 0.11035614765049433 q_family_spin: 0.8966 -> 0.8984
+tabla1_tres_nulos_fdr.csv PET GABAA / -0.20177882963698132 q_pooled_smash: 0.6094 -> 0.6096
+tabla1_tres_nulos_fdr.csv PET NMDA / -0.05149444592892315 q_pooled_spin: 0.8604 -> 0.8621
+tabla1_tres_nulos_fdr.csv PET NMDA / -0.05149444592892315 q_family_spin: 0.8966 -> 0.8984
+tabla1_tres_nulos_fdr.csv PET MGLUR5 / 0.0031301294041302438 p_spin: 0.9863 -> 0.9867
+tabla1_tres_nulos_fdr.csv PET MGLUR5 / 0.0031301294041302438 q_pooled_spin: 0.9863 -> 0.9867
+tabla1_tres_nulos_fdr.csv PET MGLUR5 / 0.0031301294041302438 q_family_spin: 0.9863 -> 0.9867
+tabla1_tres_nulos_fdr.csv PET H3 / 0.1268465854868878 q_pooled_spin: 0.8604 -> 0.8621
+tabla1_tres_nulos_fdr.csv PET H3 / 0.1268465854868878 q_family_spin: 0.8966 -> 0.8984
+tabla1_tres_nulos_fdr.csv PET A4B2 / 0.13665686910714966 q_pooled_spin: 0.8604 -> 0.8621
+tabla1_tres_nulos_fdr.csv PET A4B2 / 0.13665686910714966 q_family_spin: 0.8966 -> 0.8984
+tabla1_tres_nulos_fdr.csv PET M1 / 0.06943609417514882 p_spin: 0.7562 -> 0.7586
+tabla1_tres_nulos_fdr.csv PET M1 / 0.06943609417514882 q_pooled_spin: 0.8604 -> 0.8621
+tabla1_tres_nulos_fdr.csv PET M1 / 0.06943609417514882 q_family_spin: 0.8966 -> 0.8984
+tabla1_tres_nulos_fdr.csv PET VACHT / -0.045081497881436804 p_spin: 0.8103 -> 0.8128
+tabla1_tres_nulos_fdr.csv PET VACHT / -0.045081497881436804 q_pooled_spin: 0.8604 -> 0.8621
+tabla1_tres_nulos_fdr.csv PET VACHT / -0.045081497881436804 q_family_spin: 0.8966 -> 0.8984
+tabla2_fdr.csv MDD adults / T1w/T2w myelin p_spin: 0.0232 -> 0.0256
+tabla2_fdr.csv MDD adults / T1w/T2w myelin q_spin_30: 0.0994 -> 0.1012
+tabla2_fdr.csv MDD adults / MEG intrinsic timescale q_spin_30: 0.0994 -> 0.1012
+tabla2_fdr.csv MDD recurrent / Principal functional gradient p_spin: 0.0031 -> 0.0055
+tabla2_fdr.csv MDD recurrent / Principal functional gradient q_spin_30: 0.0465 -> 0.0630
+tabla2_fdr.csv MDD recurrent / Evolutionary expansion p_spin: 0.2791 -> 0.2815
+tabla2_fdr.csv MDD adolescents / Principal functional gradient q_spin_30: 0.3708 -> 0.3753
+tabla2_fdr.csv MDD adolescents / T1w/T2w myelin p_spin: 0.3080 -> 0.3105
+tabla2_fdr.csv MDD adolescents / T1w/T2w myelin q_spin_30: 0.4200 -> 0.4234
+tabla2_fdr.csv MDD adolescents / Developmental expansion p_spin: 0.5836 -> 0.5860
+tabla2_fdr.csv MDD adolescents / Developmental expansion q_spin_30: 0.6485 -> 0.6512
+tabla2_fdr.csv OCD / Principal functional gradient q_spin_30: 0.0465 -> 0.0630
+tabla2_fdr.csv OCD / T1w/T2w myelin p_spin: 0.1978 -> 0.2002
+tabla2_fdr.csv OCD / T1w/T2w myelin q_spin_30: 0.3708 -> 0.3753
+tabla2_fdr.csv OCD / Evolutionary expansion p_spin: 0.5170 -> 0.5194
+tabla2_fdr.csv OCD / Evolutionary expansion q_spin_30: 0.5966 -> 0.5994
+tabla2_fdr.csv OCD / Developmental expansion p_spin: 0.1518 -> 0.1542
+tabla2_fdr.csv OCD / Developmental expansion q_spin_30: 0.3253 -> 0.3304
+tabla2_fdr.csv OCD / MEG intrinsic timescale p_spin: 0.1149 -> 0.1174
+tabla2_fdr.csv OCD / MEG intrinsic timescale q_spin_30: 0.2651 -> 0.2709
