@@ -16,7 +16,7 @@ Corresponding author: Carlos Hesed Virto Farfán, Centro de Investigación en Ne
 |---|---|
 | `analisis_extra` | Analysis and figure scripts, with their outputs (`salidas/`) and small input tables. (29 files) |
 | `CITATION.cff` | How to cite this repository. |
-| `figuras` | Final figures of the article (PNG, and PDF where available). (10 files) |
+| `figuras` | Final figures of the article (PNG and PDF; version 2, 16 Dec 2026, including Supplementary Figures S1-S3). (16 files) |
 | `LICENSE` | MIT licence (code). |
 | `LICENSE-DATA.md` | Licences of the derived data and figures. |
 | `requirements-abagen.txt` | Separate environment for abagen (Allen data processing). |
@@ -37,6 +37,7 @@ Folder names keep the authors' working layout (Spanish), so that the relative pa
 | `analisis_extra/codigo_base/step_max_corregido.py` | Corrected max-over-cut-offs test of the quintile step model. |
 | `analisis_extra/codigo_base/comparar_tolerancia.py` | Compares the November outputs (no tolerance) with the re-run with tolerance 1e-12 (CANONICO 4c); prints every value whose 3-decimal rounding changes. |
 | `analisis_extra/codigo_base/figuras_final.py` | Project 11, final submission (Cerebral Cortex): Figures 1-5 at final size (double column 180 mm), TIFF (LZW, 600 ppi) + PNG (300 ppi) for the manuscript. |
+| `analisis_extra/figuras_v2/figuras_v2_11.py` | Figures version 2 (Figures 1-5 and Supplementary Figures S1-S3); imports `figuras_final.py` for the data and redraws the null distributions of Fig. 4C and Fig. S2 with the same seeds and cached surrogates. |
 | `analisis_extra/codigo_base/analisis.py` | Shared helper library: Desikan–Killiany regions, input maps (ENIGMA, PET, neuromaps, AHBA), spherical-rotation and variogram nulls, expression-matched gene-set nulls, FDR and cortical-surface figures. |
 | `analisis_extra/codigo_base/comun11.py` | Shared loader for the project-11 statistical re-analysis (read-only use of the original code and data). |
 | `analisis_extra/codigo_base/run_fase3.cmd` | Windows launcher of the phase-3 scripts (order of execution). |
