@@ -2,7 +2,7 @@
 
 Code and derived results for the manuscript:
 
-> Virto-Farfán CH, Váscones-Román FF, Virto Concha CA, Tafet GE. Depression-related thinning, stress genes and the cortical hierarchy.
+> Virto-Farfán CH, Váscones-Román FF, Tafet GE. Depression-related thinning, stress genes and the cortical hierarchy.
 
 **Status:** Manuscript submitted to *Cerebral Cortex*; under review. The article reference and the Zenodo DOI will be added on publication.
 
